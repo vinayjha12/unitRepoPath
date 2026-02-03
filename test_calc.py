@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 from unittest.mock import MagicMock, patch
 
-# PATH SETUP — MUST COME IMMEDIATELY AFTER STANDARD IMPORTS
+# PATH SETUP ??? MUST COME IMMEDIATELY AFTER STANDARD IMPORTS
 # This ensures project modules can be imported below
 
 REPO_ROOT = Path(__file__).parent.parent.parent / f"calculator"
@@ -17,9 +17,9 @@ from calc import Calculator
 # PATCHING RULES - FOLLOW EXACTLY:
 
 # - When using @patch, ALWAYS patch standard library modules correctly:
-#   • For json.dump/dumps → use @patch("json.dumps") or @patch("json.dump")
-#   • For os.getcwd, os.makedirs → @patch("os.getcwd"), @patch("os.makedirs")
-#   • For open() → @patch("builtins.open")
+#   ??? For json.dump/dumps ??? use @patch("json.dumps") or @patch("json.dump")
+#   ??? For os.getcwd, os.makedirs ??? @patch("os.getcwd"), @patch("os.makedirs")
+#   ??? For open() ??? @patch("builtins.open")
 
 # - NEVER patch as 'utils.mock_dynamic_data.json' or similar
 # - NEVER patch your own module for standard library calls unless it explicitly re-exports them
@@ -52,7 +52,7 @@ def calc():
         calculator.total_label = MagicMock()
         calculator.label = MagicMock()
         calculator.window = MagicMock()
-        yield calculator
+        yield calculato
 
 class TestCalculator:
     def test_init(self, calc):
